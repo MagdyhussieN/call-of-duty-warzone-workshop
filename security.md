@@ -287,4 +287,4 @@ whole thing is rebuilt each patch anyway, that difference is small.
 
 ---
 
-*call-of-duty-warzone-workshop · Updated 2027-01-01 · Shared under the MIT License*
+*call-of-duty-warzone-workshop · Updated 2027-01-02 · Shared under the MIT License*
